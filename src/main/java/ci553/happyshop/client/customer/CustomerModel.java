@@ -155,7 +155,7 @@ public class CustomerModel {
         ArrayList<Product> grouped = groupProductsById(this.trolley);
 
         // sort by Product ID (ascending)
-        grouped.sort((p1, p2) -> p1.getProductId().compareTo(p2.getProductId()));
+        grouped.sort(java.util.Comparator.comparing(Product::getProductId));
 
         return grouped;
     }

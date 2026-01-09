@@ -66,16 +66,13 @@ public class CustomerModel {
         if (this.theProduct != null) {
             this.trolley.add(this.theProduct);
 
-            // trolley.add(theProduct) — Product is appended to the end of the trolley.
-            // To keep the trolley organized, add code here or call a method that:
-            //TODO
-            // 1. Merges items with the same product ID (combining their quantities).
-            // 2. Sorts the products in the trolley by product ID.
-            trolley.add(theProduct);
-            displayTaTrolley = ProductListFormatter.buildString(trolley); //build a String for trolley so that we can show it
-        }
-        else{
-            displayLaSearchResult = "Please search for an available product before adding it to the trolley";
+            // use organised trolley instead of raw list
+            ArrayList<Product> organisedTrolley = getOrganisedTrolley();
+            this.displayTaTrolley = ProductListFormatter.buildString(organisedTrolley);
+
+        } else {
+            this.displayLaSearchResult =
+                    "Please search for an available product before adding it to the trolley";
             System.out.println("must search and get an available product before add to trolley");
         }
         displayTaReceipt=""; // Clear receipt to switch back to trolleyPage (receipt shows only when not empty)

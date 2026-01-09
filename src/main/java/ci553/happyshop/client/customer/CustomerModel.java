@@ -75,8 +75,9 @@ public class CustomerModel {
                     "Please search for an available product before adding it to the trolley";
             System.out.println("must search and get an available product before add to trolley");
         }
-        displayTaReceipt=""; // Clear receipt to switch back to trolleyPage (receipt shows only when not empty)
-        updateView();
+
+        this.displayTaReceipt = "";
+        this.updateView();
     }
 
     void checkOut() throws IOException, SQLException {

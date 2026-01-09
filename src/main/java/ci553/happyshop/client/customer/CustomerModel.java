@@ -152,6 +152,16 @@ public class CustomerModel {
         return new ArrayList<>(grouped.values());
     }
 
+    private ArrayList<Product> getOrganisedTrolley() {
+        ArrayList<Product> grouped = groupProductsById(this.trolley);
+
+        // sort by Product ID (ascending)
+        grouped.sort((p1, p2) -> p1.getProductId().compareTo(p2.getProductId()));
+
+        return grouped;
+    }
+
+
     void cancel(){
         trolley.clear();
         displayTaTrolley="";

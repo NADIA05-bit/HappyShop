@@ -9,7 +9,7 @@ import java.util.ArrayList;
  * The Order class represents a customer order, including metadata and a list of ordered products.
  *
  * Responsibilities:
- * - sotres information about an order, including order ID, current order state, timestamps, and the list of products.
+ * - sorts information about an order, including order ID, current order state, timestamps, and the list of products.
  * - Provides getter methods for order attributes and allows updating the order state.
  * - Formats the full order details for writing to a file, including timestamps and item list.
  *

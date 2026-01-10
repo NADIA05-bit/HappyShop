@@ -40,8 +40,7 @@ import java.util.stream.Stream;
  * managementing logic into a unified workflow.</p>
  */
 
-public class OrderHub  {
-    private static OrderHub orderHub; //singleton instance
+public class OrderHub {
 
     // One OrderHub per clientId (A, B, etc.)
     private static final Map<String, OrderHub> hubs = new TreeMap<>();

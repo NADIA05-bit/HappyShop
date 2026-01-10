@@ -101,12 +101,6 @@ public class PickerModel {
         updatePickerView();
     }
 
-    // Registers this PickerModel instance with the OrderHub
-    //so it can receive updates about orderMap changes.
-    public void registerWithOrderHub(){
-        OrderHub orderHub = OrderHub.getOrderHub();
-        orderHub.registerPickerModel(this);
-    }
 
     //Notifies the OrderHub of a change in the order state.
     //If the order is moving to the 'Progressing' state, asks OrderHub to read the order detail

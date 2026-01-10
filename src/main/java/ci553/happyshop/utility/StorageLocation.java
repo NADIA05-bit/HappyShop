@@ -35,7 +35,7 @@ import java.nio.file.Files;
 
  * These static paths ensure consistent folder usage throughout the application and simplify
  * file-related operations such as reset, loading, and persistence.
- *
+
  * By centralizing all locations for external storage in this class,
  * any changes to these directory only need to be made here.
  * This avoids the need to modify the path throughout the entire codebase.

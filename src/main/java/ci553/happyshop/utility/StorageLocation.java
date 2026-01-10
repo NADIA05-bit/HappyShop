@@ -10,7 +10,7 @@ import java.nio.file.Files;
  * It provides both String and Path representations for accessing and manipulating files and directories.
  
  * Key responsibilities:
- *
+
  * 1. Image Storage:
  *    - imageFolder / imageFolderPath:
  *         The working folder for storing product images used in the live system.

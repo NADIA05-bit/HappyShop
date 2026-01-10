@@ -113,8 +113,8 @@ public class Main extends Application {
     //The OrderTracker GUI - for customer to track their order's state(Ordered, Progressing, Collected)
     //This client is simple and does not follow the MVC pattern, as it only registers with the OrderHub
     //to receive order status notifications. All logic is handled internally within the OrderTracker.
-    private void startOrderTracker(){
-        OrderTracker orderTracker = new OrderTracker();
+    private void startOrderTracker(String clientId){
+        OrderTracker orderTracker = new OrderTracker(clientId);
         orderTracker.registerWithOrderHub();
     }
 

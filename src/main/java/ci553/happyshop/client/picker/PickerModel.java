@@ -111,10 +111,11 @@ public class PickerModel {
 
     private String buildOrderMapString() {
         StringBuilder sb = new StringBuilder();
-        for(Map.Entry<Integer, OrderState> entry : orderMap.entrySet()) {
-            int orderId = entry.getKey();
-            OrderState orderState = entry.getValue();
-            sb.append(orderId).append(" ".repeat(8)).append(orderState).append("\n");
+        for (Map.Entry<Integer, OrderState> entry : orderMap.entrySet()) {
+            sb.append(entry.getKey())
+                    .append("        ")
+                    .append(entry.getValue())
+                    .append("\n");
         }
         return sb.toString();
     }

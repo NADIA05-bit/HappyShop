@@ -208,8 +208,11 @@ public class OrderHub  {
     //Initializes the internal order map by loading the uncollected orders from the file system.
     // Called during system startup by the Main class.
     public void initializeOrderMap(){
-        ArrayList<Integer> orderedIds = orderIdsLoader(orderedPath);
-        ArrayList<Integer> progressingIds = orderIdsLoader(progressingPath);
+        ArrayList<Integer> orderedIds =
+                orderIdsLoader(StorageLocation.orderedPath(clientId));
+        ArrayList<Integer> progressingIds =
+                orderIdsLoader(StorageLocation.progressingPath(clientId));
+
         if(orderedIds.size()>0){
             for(Integer orderId : orderedIds){
                 orderMap.put(orderId, OrderState.Ordered);

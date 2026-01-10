@@ -23,6 +23,7 @@ import java.util.TreeMap;
 public class OrderTracker {
     private final int WIDTH = UIStyle.trackerWinWidth;
     private final int HEIGHT = UIStyle.trackerWinHeight;
+    private final String clientId;
 
     // TreeMap (orderID,state) holding order IDs and their corresponding states.
     private static final TreeMap<Integer, OrderState> ordersMap = new TreeMap<>();

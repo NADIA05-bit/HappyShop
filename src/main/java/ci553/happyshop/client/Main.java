@@ -44,9 +44,8 @@ public class Main extends Application {
     //starts the system
     @Override
     public void start(Stage window) throws IOException {
-        startCustomerClient();
-        startPickerClient();
-        startOrderTracker();
+        StorageLocation.ensureOrderFolders("A");
+        StorageLocation.ensureOrderFolders("B");
 
         startCustomerClient();
         startPickerClient();

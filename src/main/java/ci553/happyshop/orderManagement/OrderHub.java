@@ -89,7 +89,7 @@ public class OrderHub  {
 
         //write order details to file for the orderId in orderedPath (ie. orders/ordered)
         String orderDetail = theOrder.orderDetails();
-        Path path = orderedPath;
+        Path path = StorageLocation.orderedPath(clientId);
         OrderFileManager.createOrderFile(path, orderId, orderDetail);
 
         orderMap.put(orderId, theOrder.getState()); //add the order to orderMap,state is Ordered initially

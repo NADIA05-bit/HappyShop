@@ -137,7 +137,6 @@ public class Main extends Application {
         WarehouseView view = new WarehouseView();
         WarehouseController controller = new WarehouseController();
         WarehouseModel model = new WarehouseModel();
-        DatabaseRW databaseRW = DatabaseRWFactory.createDatabaseRW();
 
         // Link controller, model, and view and start view
         view.controller = controller;

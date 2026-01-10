@@ -40,6 +40,10 @@ import java.util.TreeSet;
  */
 
 public class PickerModel {
+
+    private final String clientId;
+    private final OrderHub orderHub;
+
     public PickerView pickerView;
     private OrderHub orderHub = OrderHub.getOrderHub();
 

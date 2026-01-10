@@ -102,9 +102,6 @@ public class PickerModel {
     }
 
 
-    //Notifies the OrderHub of a change in the order state.
-    //If the order is moving to the 'Progressing' state, asks OrderHub to read the order detail
-    // from the file system for displaying in the pickerView.
     private void notifyOrderHub() throws IOException {
         orderHub.changeOrderStateMoveFile(theOrderId, theOrderState);
         if (theOrderState == OrderState.Progressing) {

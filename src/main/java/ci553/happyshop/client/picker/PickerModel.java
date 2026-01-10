@@ -15,9 +15,8 @@ public class PickerModel {
 
     public PickerView pickerView;
 
-    //two elements that need to be passed to PickerView for updating.
-    private String displayTaOrderMap="";
-    private String displayTaOrderDetail ="";
+    private String displayTaOrderMap = "";
+    private String displayTaOrderDetail = "";
 
     // TreeMap (orderID,state) holding order IDs and their corresponding states.
     private static TreeMap<Integer, OrderState> orderMap = new TreeMap<>();

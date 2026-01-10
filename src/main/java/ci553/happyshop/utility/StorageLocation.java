@@ -8,7 +8,7 @@ import java.nio.file.Files;
 /**
  * This class centralizes the location of all external storage folders and files used by the system.
  * It provides both String and Path representations for accessing and manipulating files and directories.
- 
+
  * Key responsibilities:
 
  * 1. Image Storage:

@@ -72,13 +72,10 @@ public class PickerModel {
             displayTaOrderDetail = "All orders are currently taken";
             updatePickerView();
 
-    // Lock an order
-    private boolean lockOrder(int orderId) {
-        if (lockedOrderIds.contains(orderId)) {
-            return false; // Order is already locked
-        } else {
-            lockedOrderIds.add(orderId);
-            return true; // Successfully locked the order
+        } catch (IOException e) {
+            e.printStackTrace();
+            displayTaOrderDetail = "Error starting order";
+            updatePickerView();
         }
     }
 

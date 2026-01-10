@@ -48,9 +48,9 @@ public class OrderHub  {
 
     private final String clientId;
 
-    private TreeMap<Integer,OrderState> orderMap = new TreeMap<>();
-    private TreeMap<Integer,OrderState> OrderedOrderMap = new TreeMap<>();
-    private TreeMap<Integer,OrderState> progressingOrderMap = new TreeMap<>();
+    private TreeMap<Integer, OrderState> orderMap = new TreeMap<>();
+    private TreeMap<Integer, OrderState> orderedOrderMap = new TreeMap<>();
+    private TreeMap<Integer, OrderState> progressingOrderMap = new TreeMap<>();
 
     /**
      * Two Lists to hold all registered OrderTracker and PickerModel observers.

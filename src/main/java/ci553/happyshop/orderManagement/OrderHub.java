@@ -70,7 +70,7 @@ public class OrderHub {
         return hubs.get(clientId);
     }
 
-    //Creates a new order using the provided list of products.
+//Creates a new order using the provided list of products.
     //and also notify picker and orderTracker
     public Order newOrder(ArrayList<Product> trolley) throws IOException, SQLException {
         int orderId = OrderCounter.generateOrderId(); //get unique orderId

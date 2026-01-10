@@ -28,7 +28,7 @@ public class CustomerClient extends Application {
     public void start(Stage window) {
         CustomerView cusView = new CustomerView();
         CustomerController cusController = new CustomerController();
-        CustomerModel cusModel = new CustomerModel();
+        CustomerModel cusModel = new CustomerModel("A");
         DatabaseRW databaseRW = DatabaseRWFactory.createDatabaseRW();
 
         cusView.cusController = cusController;

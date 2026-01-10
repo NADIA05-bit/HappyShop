@@ -19,7 +19,10 @@ public class OrderTrackerClient extends Application {
 
     @Override
     public void start(Stage window) {
-        OrderTracker orderTracker = new OrderTracker();
+        String clientId = getParameters().getUnnamed().isEmpty()
+                ? "A"
+                : getParameters().getUnnamed().get(0);
+        OrderTracker orderTracker = new OrderTracker(clientId);
         orderTracker.registerWithOrderHub();
     }
 }

@@ -58,7 +58,7 @@ public class OrderTracker {
      * This allows the OrderTracker to receive updates on order state changes.
      */
     public void registerWithOrderHub(){
-        OrderHub orderHub = OrderHub.getOrderHub();
+        OrderHub orderHub = OrderHub.getOrderHub(clientId);
         orderHub.registerOrderTracker(this);
     }
 

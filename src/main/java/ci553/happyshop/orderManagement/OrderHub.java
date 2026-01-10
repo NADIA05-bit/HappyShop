@@ -43,9 +43,10 @@ import java.util.stream.Stream;
 public class OrderHub  {
     private static OrderHub orderHub; //singleton instance
 
-    private final Path orderedPath = StorageLocation.orderedPath;
-    private final Path progressingPath = StorageLocation.progressingPath;
-    private final Path collectedPath = StorageLocation.collectedPath;
+    // One OrderHub per clientId (A, B, etc.)
+    private static final Map<String, OrderHub> hubs = new TreeMap<>();
+
+    private final String clientId;
 
     private TreeMap<Integer,OrderState> orderMap = new TreeMap<>();
     private TreeMap<Integer,OrderState> OrderedOrderMap = new TreeMap<>();

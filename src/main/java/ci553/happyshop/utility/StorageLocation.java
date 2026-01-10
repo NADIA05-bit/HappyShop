@@ -17,7 +17,7 @@ import java.nio.file.Files;
  *    - imageResetFolder / imageResetFolderPath:
  *         A backup folder containing original product images.
  *         Used to restore image content when resetting the database.
- *
+
  * 2. Order Management:
  *    - ordersFolder / ordersPath:
  *         Root folder for all orders.

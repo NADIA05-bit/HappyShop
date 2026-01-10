@@ -105,7 +105,6 @@ public class PickerModel {
     private void notifyOrderHub() throws IOException {
         orderHub.changeOrderStateMoveFile(theOrderId, theOrderState);
         if (theOrderState == OrderState.Progressing) {
-            // Read order file, ie. order details
             displayTaOrderDetail = orderHub.getOrderDetailForPicker(theOrderId);
         }
     }

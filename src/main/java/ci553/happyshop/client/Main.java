@@ -99,8 +99,8 @@ public class Main extends Application {
      *
      * Also registers the PickerModel with the OrderHub to receive order notifications.
      */
-    private void startPickerClient(){
-        PickerModel pickerModel = new PickerModel();
+    private void startPickerClient(String clientId){
+        PickerModel pickerModel = new PickerModel(clientId);
         PickerView pickerView = new PickerView();
         PickerController pickerController = new PickerController();
         pickerView.pickerController = pickerController;

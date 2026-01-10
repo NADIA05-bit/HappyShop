@@ -64,4 +64,19 @@ public class StorageLocation {
     //OrderCounter File and its Path, ie orders/orderCounter.txt
     public static final String orderCounterFile = "orderCounter.txt";
     public static final Path orderCounterPath = ordersPath.resolve(orderCounterFile);
+
+    // --- Client-specific order folders (A/B separation) ---
+
+    public static Path orderedPath(String clientId) {
+        return ordersPath.resolve(clientId).resolve("ordered");
+    }
+
+    public static Path progressingPath(String clientId) {
+        return ordersPath.resolve(clientId).resolve("progressing");
+    }
+
+    public static Path collectedPath(String clientId) {
+        return ordersPath.resolve(clientId).resolve("collected");
+    }
+
 }

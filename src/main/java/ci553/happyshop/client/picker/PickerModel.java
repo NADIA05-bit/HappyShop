@@ -79,11 +79,6 @@ public class PickerModel {
         }
     }
 
-    // Unlock an order
-    private void unlockOrder(int orderId) {
-        lockedOrderIds.remove(orderId);
-    }
-
     // Check if an order is locked
     private boolean isOrderLocked(int orderId) {
         return lockedOrderIds.contains(orderId);

@@ -77,8 +77,7 @@ public class Main extends Application {
     private void startCustomerClient(String clientId){
         CustomerView cusView = new CustomerView();
         CustomerController cusController = new CustomerController();
-        CustomerModel cusModel = new CustomerModel();
-        DatabaseRW databaseRW = DatabaseRWFactory.createDatabaseRW();
+        CustomerModel cusModel = new CustomerModel(clientId);
 
         cusView.cusController = cusController;
         cusController.cusModel = cusModel;

@@ -18,9 +18,8 @@ public class PickerModel {
     private String displayTaOrderMap = "";
     private String displayTaOrderDetail = "";
 
-    // TreeMap (orderID,state) holding order IDs and their corresponding states.
-    private static TreeMap<Integer, OrderState> orderMap = new TreeMap<>();
-    private static TreeSet<Integer> lockedOrderIds = new TreeSet<>(); // Track locked orders by orderId
+    // Orders visible to this picker
+    private TreeMap<Integer, OrderState> orderMap = new TreeMap<>();
 
     private int theOrderId=0; //Order ID assigned to a picker;
                               // 0 means no order is currently assigned.

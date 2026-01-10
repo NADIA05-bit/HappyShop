@@ -63,7 +63,13 @@ public class OrderHub  {
     private ArrayList<OrderTracker> orderTrackerList = new ArrayList<>();
     private ArrayList<PickerModel> pickerModelList = new ArrayList<>();
 
-    private final ScheduledExecutorService scheduler = Executors.newScheduledThreadPool(1);
+    private final ScheduledExecutorService scheduler =
+            Executors.newScheduledThreadPool(1);
+
+    // Private constructor — client-specific
+    private OrderHub(String clientId) {
+        this.clientId = clientId;
+    }
 
     //Singleton pattern
     private OrderHub() {}

@@ -120,7 +120,7 @@ public class Main extends Application {
 
     //initialize the orderMap<orderId, orderState> for OrderHub during system startup
     private void initializeOrderMap(){
-        OrderHub orderHub = OrderHub.getOrderHub();
+        OrderHub orderHub = OrderHub.getOrderHub("A");
         orderHub.initializeOrderMap();
     }
 

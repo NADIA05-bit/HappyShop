@@ -8,37 +8,6 @@ import java.util.Map;
 import java.util.TreeMap;
 import java.util.TreeSet;
 
-/**
- * PickerModel represents the logic order picker.
- * PickerModel handles two main responsibilities:
- * 1. Observing OrderHub.
- * 2. Notifying PickerView to Updates user interface.
- *
- * 1. Observing OrderHub.
- * PickerModel is an observer of  OrderHub, receiving orderMap from OrderHub.
- * When a picker claims a task, PickerModel:
- * - Retrieves the first unlocked order from the orderMap.
- * - Locks the selected order to prevent other pickers from accessing it.
- * - Notifies OrderHub to update the orderMap, and begin preparation of the order.
- *
- * Once the order is collected by the customer, PickerModel:
- * - Unlocks the order.
- * - Notifies OrderHub to update the orderMap.
- * - Begins the next task if available.
- *
- * All changes in order state are centralized through OrderHub to ensure synchronization.
- * No picker directly changes the display before OrderHub updates the shared orderMap;
- * instead, each PickerModel waits for OrderHub's notification to refresh its state.
- *
- * Imagine the interaction flow:
- * PickerModel: "Hey OrderHub, I found an order that needs to be prepared. Please update the orderMap."
- * OrderHub: "Got it. I'll update the orderMap first."
- * OrderHub (after updating): "Attention all pickers: the orderMap has changed. Please refresh your views."
- *
- * This ensures that all PickerModels stay in sync by only updating their local state
- * in response to centralized changes made by the OrderHub.
- */
-
 public class PickerModel {
 
     private final String clientId;

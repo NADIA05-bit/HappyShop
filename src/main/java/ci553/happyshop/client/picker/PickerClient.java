@@ -23,7 +23,8 @@ public class PickerClient extends Application {
      */
     @Override
     public void start(Stage window) {
-        PickerModel pickerModel = new PickerModel();
+
+        PickerModel pickerModel = new PickerModel("A");
         PickerView pickerView = new PickerView();
         PickerController pickerController = new PickerController();
 

@@ -90,12 +90,15 @@ public class PickerModel {
 
         try {
             theOrderState = OrderState.Collected;
-            notifyOrderHub(); // Notify the OrderHub about the state change
-            displayTaOrderDetail = "";
-            updatePickerView(); // update picker view
-            theOrderId=0;  //reset to no order is with the picker
-            unlockOrder(theOrderId);//remove the order from locked orderId set
+            notifyOrderHub();
+        } catch (IOException e) {
+            e.printStackTrace();
         }
+
+        unlockOrder(finishedOrderId);
+        theOrderId = 0;
+        displayTaOrderDetail = "";
+        updatePickerView();
     }
 
     // Registers this PickerModel instance with the OrderHub

@@ -27,24 +27,50 @@ public class PickerModel {
     private int theOrderId = 0;
     private OrderState theOrderState;
 
-    /**
-     * Attempts to find an unlocked order for this picker and mark it as progressing.
-     * The order will be locked to prevent other pickers from accessing it.
-     * Only the first unlocked order found will be processed.
-     */
-    public void doProgressing() throws IOException {
-        for (Map.Entry<Integer, OrderState> entry : orderMap.entrySet()) {
-            int orderId = entry.getKey();
-            if (!isOrderLocked(orderId)) { // Find the first unlocked order
-                lockOrder(orderId);// Lock the order to prevent other pickers from taking it
-                theOrderId = orderId; // Save the assigned orderId to this picker and update its state
-                theOrderState = OrderState.Progressing;
-                notifyOrderHub();// Notify the OrderHub about the state change
-                updatePickerView(); // Refresh picker view
-                return; // Exit after handling one order
-            }
-        }
+    // Constructor
+    public PickerModel(String clientId) {
+        this.clientId = clientId;
+        this.orderHub = OrderHub.getOrderHub(clientId);
     }
+
+    // REQUIRED by OrderHub
+    public void setOrderMap(TreeMap<Integer, OrderState> om) {
+        orderMap.clear();
+        orderMap.putAll(om);
+        displayTaOrderMap = buildOrderMapString();
+        updatePickerView();
+    }
+
+    // Called by PickerClient
+    public void registerWithOrderHub() {
+        orderHub.registerPickerModel(this);
+    }
+
+    // Picker claims the next available order
+    public void doProgressing() {
+        if (orderMap.isEmpty()) {
+            displayTaOrderDetail = "No orders available";
+            updatePickerView();
+            return;
+        }
+
+        try {
+            for (Map.Entry<Integer, OrderState> entry : orderMap.entrySet()) {
+                int orderId = entry.getKey();
+
+                if (lockOrder(orderId)) {
+                    theOrderId = orderId;
+                    theOrderState = OrderState.Progressing;
+
+                    notifyOrderHub();   // safe now
+                    updatePickerView();
+                    return;
+                }
+            }
+
+            // If we reach here, everything is locked
+            displayTaOrderDetail = "All orders are currently taken";
+            updatePickerView();
 
     // Lock an order
     private boolean lockOrder(int orderId) {

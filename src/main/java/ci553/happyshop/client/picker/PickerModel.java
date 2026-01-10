@@ -109,17 +109,6 @@ public class PickerModel {
         }
     }
 
-    // Sets the order map with new data and refreshes the display.
-    // This method is called by OrderHub to set orderMap for picker.
-    public void setOrderMap(TreeMap<Integer,OrderState> om) {
-        orderMap.clear();
-        orderMap.putAll(om);
-        displayTaOrderMap= buildOrderMapString();
-        updatePickerView();
-    }
-
-    //Builds a formatted string representing the current order map.
-    //Each line contains the order ID followed by its state, aligned with spacing.
     private String buildOrderMapString() {
         StringBuilder sb = new StringBuilder();
         for(Map.Entry<Integer, OrderState> entry : orderMap.entrySet()) {

@@ -47,9 +47,13 @@ public class Main extends Application {
         StorageLocation.ensureOrderFolders("A");
         StorageLocation.ensureOrderFolders("B");
 
-        startCustomerClient();
-        startPickerClient();
-        startOrderTracker();
+        startCustomerClient("A");
+        startPickerClient("A");
+        startOrderTracker("A");
+
+        startCustomerClient("B");
+        startPickerClient("B");
+        startOrderTracker("B");
 
         // Initializes the order map for the OrderHub. This must be called after starting the observer clients
         // (such as OrderTracker and Picker clients) to ensure they are properly registered for receiving updates.

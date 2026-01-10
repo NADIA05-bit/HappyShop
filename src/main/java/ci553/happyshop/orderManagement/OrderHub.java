@@ -62,12 +62,12 @@ public class OrderHub {
         this.clientId = clientId;
     }
 
-    //Singleton pattern
-    private OrderHub() {}
-    public static OrderHub getOrderHub() {
-        if (orderHub == null)
-            orderHub = new OrderHub();
-            return orderHub;
+    // Client-aware singleton accessor
+    public static synchronized OrderHub getOrderHub(String clientId) {
+        if (!hubs.containsKey(clientId)) {
+            hubs.put(clientId, new OrderHub(clientId));
+        }
+        return hubs.get(clientId);
     }
 
     //Creates a new order using the provided list of products.

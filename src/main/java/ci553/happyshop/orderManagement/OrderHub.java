@@ -119,7 +119,7 @@ public class OrderHub  {
     public void notifyPickerModels(){
         TreeMap<Integer,OrderState> orderMapForPicker = new TreeMap<>();
         progressingOrderMap = filterOrdersByState(OrderState.Progressing);
-        OrderedOrderMap = filterOrdersByState(OrderState.Ordered);
+        orderedOrderMap = filterOrdersByState(OrderState.Ordered);
         orderMapForPicker.putAll(progressingOrderMap);
         orderMapForPicker.putAll(OrderedOrderMap);
         for(PickerModel pickerModel : pickerModelList){

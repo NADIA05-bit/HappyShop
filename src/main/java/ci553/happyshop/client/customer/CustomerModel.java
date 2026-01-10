@@ -23,7 +23,12 @@ import java.util.Map;
 public class CustomerModel {
     public CustomerView cusView;
     public DatabaseRW databaseRW; //Interface type, not specific implementation
-                                  //Benefits: Flexibility: Easily change the database implementation.
+                                  //Benefits: Flexibility: Easily change the database implementation.private final String clientId;
+
+    private final String clientId;
+    public CustomerModel(String clientId) {
+        this.clientId = clientId;
+    }
 
     private Product theProduct =null; // product found from search
     private ArrayList<Product> trolley =  new ArrayList<>(); // a list of products in trolley

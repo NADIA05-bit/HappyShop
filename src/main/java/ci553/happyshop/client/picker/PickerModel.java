@@ -86,8 +86,9 @@ public class PickerModel {
             return;
         }
 
-    public void doCollected() throws IOException {
-        if(theOrderId!=0 && isOrderLocked(theOrderId)){
+        int finishedOrderId = theOrderId;
+
+        try {
             theOrderState = OrderState.Collected;
             notifyOrderHub(); // Notify the OrderHub about the state change
             displayTaOrderDetail = "";

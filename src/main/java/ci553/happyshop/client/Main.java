@@ -143,6 +143,7 @@ public class Main extends Application {
         view.controller = controller;
         controller.model = model;
         model.view = view;
+
         model.databaseRW = databaseRW;
         view.start(new Stage());
 

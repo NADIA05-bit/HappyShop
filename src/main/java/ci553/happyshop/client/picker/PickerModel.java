@@ -120,8 +120,9 @@ public class PickerModel {
         return sb.toString();
     }
 
-    private void updatePickerView()
-    {
-        pickerView.update(displayTaOrderMap,displayTaOrderDetail);
+    private void updatePickerView() {
+        if (pickerView != null) {
+            pickerView.update(displayTaOrderMap, displayTaOrderDetail);
+        }
     }
 }

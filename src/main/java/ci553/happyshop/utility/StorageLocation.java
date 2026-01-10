@@ -78,5 +78,12 @@ public class StorageLocation {
     public static Path collectedPath(String clientId) {
         return ordersPath.resolve(clientId).resolve("collected");
     }
+    // Ensure client-specific order folders exist
+    public static void ensureOrderFolders(String clientId) throws IOException {
+        Files.createDirectories(orderedPath(clientId));
+        Files.createDirectories(progressingPath(clientId));
+        Files.createDirectories(collectedPath(clientId));
+    }
+
 
 }

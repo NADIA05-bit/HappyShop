@@ -97,7 +97,7 @@ public class CustomerModel {
 
             if(insufficientProducts.isEmpty()){ // If stock is sufficient for all products
                 //get OrderHub and tell it to make a new Order
-                OrderHub orderHub =OrderHub.getOrderHub();
+                OrderHub orderHub = OrderHub.getOrderHub(clientId);
                 Order theOrder = orderHub.newOrder(trolley);
                 trolley.clear();
                 displayTaTrolley ="";

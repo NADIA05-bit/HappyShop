@@ -21,8 +21,10 @@ public class PickerModel {
     // Orders visible to this picker
     private TreeMap<Integer, OrderState> orderMap = new TreeMap<>();
 
-    private int theOrderId=0; //Order ID assigned to a picker;
-                              // 0 means no order is currently assigned.
+    // Shared lock to prevent two pickers taking the same order
+    private static final TreeSet<Integer> lockedOrderIds = new TreeSet<>();
+
+    private int theOrderId = 0;
     private OrderState theOrderState;
 
     /**

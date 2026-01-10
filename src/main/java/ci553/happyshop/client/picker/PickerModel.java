@@ -125,4 +125,23 @@ public class PickerModel {
             pickerView.update(displayTaOrderMap, displayTaOrderDetail);
         }
     }
+    // Lock an order so another picker cannot take it
+    private boolean lockOrder(int orderId) {
+        if (lockedOrderIds.contains(orderId)) {
+            return false; // already locked
+        }
+        lockedOrderIds.add(orderId);
+        return true;
+    }
+
+    // Unlock an order once completed
+    private void unlockOrder(int orderId) {
+        lockedOrderIds.remove(orderId);
+    }
+
+    // Check if an order is already locked
+    private boolean isOrderLocked(int orderId) {
+        return lockedOrderIds.contains(orderId);
+    }
+
 }

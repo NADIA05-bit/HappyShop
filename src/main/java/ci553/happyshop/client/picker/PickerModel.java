@@ -79,10 +79,12 @@ public class PickerModel {
         }
     }
 
-    // Check if an order is locked
-    private boolean isOrderLocked(int orderId) {
-        return lockedOrderIds.contains(orderId);
-    }
+
+    // Picker finishes an order
+    public void doCollected() {
+        if (theOrderId == 0 || !isOrderLocked(theOrderId)) {
+            return;
+        }
 
     public void doCollected() throws IOException {
         if(theOrderId!=0 && isOrderLocked(theOrderId)){

@@ -150,14 +150,24 @@ public class OrderHub  {
             notifyPickerModels();
 
             //change orderState in order file and move the file to new state folder
-            switch(newState){
-                case OrderState.Progressing:
-                    OrderFileManager.updateAndMoveOrderFile(orderId, newState,orderedPath,progressingPath);
-                    break;
-                case OrderState.Collected:
-                    OrderFileManager.updateAndMoveOrderFile(orderId, newState,progressingPath,collectedPath);
-                    removeCollectedOrder(orderId); //Scheduled removal
-                    break;
+            switch (newState) {
+                case OrderState.Progressing ->
+                        OrderFileManager.updateAndMoveOrderFile(
+                                orderId,
+                                newState,
+                                StorageLocation.orderedPath(clientId),
+                                StorageLocation.progressingPath(clientId)
+                        );
+
+                case OrderState.Collected -> {
+                    OrderFileManager.updateAndMoveOrderFile(
+                            orderId,
+                            newState,
+                            StorageLocation.progressingPath(clientId),
+                            StorageLocation.collectedPath(clientId)
+                    );
+                    removeCollectedOrder(orderId);
+                }
             }
         }
     }

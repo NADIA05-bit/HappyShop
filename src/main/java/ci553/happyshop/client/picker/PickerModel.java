@@ -14,7 +14,6 @@ public class PickerModel {
     private final OrderHub orderHub;
 
     public PickerView pickerView;
-    private OrderHub orderHub = OrderHub.getOrderHub();
 
     //two elements that need to be passed to PickerView for updating.
     private String displayTaOrderMap="";

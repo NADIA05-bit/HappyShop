@@ -121,7 +121,7 @@ public class OrderHub  {
         progressingOrderMap = filterOrdersByState(OrderState.Progressing);
         orderedOrderMap = filterOrdersByState(OrderState.Ordered);
         orderMapForPicker.putAll(progressingOrderMap);
-        orderMapForPicker.putAll(OrderedOrderMap);
+        orderMapForPicker.putAll(orderedOrderMap);
         for(PickerModel pickerModel : pickerModelList){
             pickerModel.setOrderMap(orderMapForPicker);
         }

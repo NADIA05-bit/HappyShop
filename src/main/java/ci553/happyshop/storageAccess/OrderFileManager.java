@@ -53,6 +53,7 @@ public class OrderFileManager {
             Files.createDirectories(path.getParent());
 
             Files.createFile(path);
+
             try (BufferedWriter writer = Files.newBufferedWriter(path)) {
                 writer.write(orderDetail);
                 writer.newLine();

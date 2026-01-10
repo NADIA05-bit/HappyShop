@@ -195,7 +195,11 @@ public class OrderHub  {
     public String  getOrderDetailForPicker(int orderId) throws IOException {
         OrderState state = orderMap.get(orderId);
         if(state.equals(OrderState.Progressing)) {
-            return OrderFileManager.readOrderFile(progressingPath,orderId);
+            return OrderFileManager.readOrderFile(
+                    StorageLocation.progressingPath(clientId),
+                    orderId
+            );
+
         }else{
             return "the fuction is only for picker";
         }

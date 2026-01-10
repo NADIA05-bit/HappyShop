@@ -30,7 +30,8 @@ public class OrderTracker {
     private final TextArea taDisplay; //area to show all orderId and their state on the GUI
 
      //Constructor initializes the UI, a title Label, and a TextArea for displaying the order details.
-    public OrderTracker() {
+    public OrderTracker(String clientId) {
+        this.clientId = clientId;
         Label laTitle = new Label("Order_ID,  State");
         laTitle.setStyle(UIStyle.labelTitleStyle);
 

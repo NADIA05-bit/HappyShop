@@ -48,7 +48,10 @@ public class OrderFileManager {
     public static void createOrderFile(Path dir, int orderId, String orderDetail) throws IOException {
         String orderFileName = String.valueOf(orderId)+".txt";
         Path path = dir.resolve(orderFileName); // eg. orders/ordered/12.txt
-        if(Files.notExists(path)) {
+        if (Files.notExists(path)) {
+            
+            Files.createDirectories(path.getParent());
+
             Files.createFile(path);
             try (BufferedWriter writer = Files.newBufferedWriter(path)) {
                 writer.write(orderDetail);

@@ -115,9 +115,6 @@ public class CustomerModel {
         updateView();
     }
 
-        this.displayTaReceipt = "";
-        this.updateView();
-    }
 
     void checkOut() throws IOException, SQLException {
         if(!trolley.isEmpty()){

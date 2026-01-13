@@ -22,7 +22,6 @@ import java.io.IOException;
  * It serves as a foundation for UI logic and starts all the clients (UI) in one go.
  * This class launches all standalone clients (Customer, Picker, OrderTracker, Warehouse, EmergencyExit)
  * and links them together into a fully working system.
- *
  * It performs essential setup tasks, such as initializing the order map in the OrderHub
  * and registering observers.
  *

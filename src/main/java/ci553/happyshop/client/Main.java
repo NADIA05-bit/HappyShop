@@ -94,8 +94,7 @@ public class Main extends Application {
     /** The picker GUI, - for staff to pack customer's order,
      * Creates the Model, View, and Controller objects for the Picker client.
      * Links them together so they can communicate with each other.
-     * Starts the Picker interface.
-     *
+     * Starts the Picker interface
      * Also registers the PickerModel with the OrderHub to receive order notifications.
      */
     private void startPickerClient(String clientId){

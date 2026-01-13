@@ -143,11 +143,24 @@ public class CustomerModel {
             else {
                 // 1. Build a clear stock shortage message
                 StringBuilder errorMsg = new StringBuilder();
-                for(Product p : insufficientProducts){
-                    errorMsg.append("\u2022 "+ p.getProductId()).append(", ")
-                            .append(p.getProductDescription()).append(" (Only ")
-                            .append(p.getStockQuantity()).append(" available, ")
-                            .append(p.getOrderedQuantity()).append(" requested)\n");
+                errorMsg.append("Checkout failed due to insufficient stock:\n\n");
+
+                for (Product p : insufficientProducts) {
+                    errorMsg.append("• ")
+                            .append(p.getProductId())
+                            .append(" ")
+                            .append(p.getProductDescription())
+                            .append("\n  Requested: ")
+                            .append(p.getOrderedQuantity())
+                            .append(", Available: ")
+                            .append(p.getStockQuantity())
+                            .append("\n\n");
+                }
+
+                // 2. Remove insufficient products from trolley
+                for (Product insufficient : insufficientProducts) {
+                    trolley.removeIf(p ->
+                            p.getProductId().equals(insufficient.getProductId()));
                 }
                 theProduct=null;
 

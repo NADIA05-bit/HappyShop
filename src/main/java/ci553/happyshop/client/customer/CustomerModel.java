@@ -162,7 +162,6 @@ public class CustomerModel {
                     trolley.removeIf(p ->
                             p.getProductId().equals(insufficient.getProductId()));
                 }
-                theProduct=null;
 
                 //TODO
                 // Add the following logic here:

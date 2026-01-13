@@ -39,10 +39,10 @@ public class CustomerModel {
     void search() throws SQLException {
         String input = cusView.tfId.getText().trim();
 
-                String baseInfo = String.format("Product_Id: %s\n%s,\nPrice: £%.2f", productId, description, unitPrice);
-                String quantityInfo = stock < 100 ? String.format("\n%d units left.", stock) : "";
-                displayLaSearchResult = baseInfo + quantityInfo;
-                System.out.println(displayLaSearchResult);
+            if (input.isEmpty()) {
+                displayLaSearchResult = "Please enter a product ID or keyword";
+                updateView();
+                return;
             }
             else{
                 theProduct=null;

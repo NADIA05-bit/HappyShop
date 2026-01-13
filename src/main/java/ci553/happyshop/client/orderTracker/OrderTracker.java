@@ -67,6 +67,7 @@ public class OrderTracker {
      * This method is called by OrderHub when order states are updated.
      */
     public void setOrderMap(TreeMap<Integer, OrderState> om) {
+        javafx.application.Platform.runLater(() -> {
         ordersMap.clear(); // Clears the current map to replace it with the new data.
         ordersMap.putAll(om);// Adds all new order data to the map.
         displayOrderMap();// Updates the display with the new order map.

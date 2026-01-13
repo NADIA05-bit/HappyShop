@@ -85,8 +85,25 @@ public class CustomerModel {
             displayLaSearchResult = "No matching products found";
             updateView();
         }
-        updateView();
-    }
+
+
+    public void addToTrolley() {
+
+        // No product searched
+        if (theProduct == null) {
+            displayLaSearchResult =
+                    "Please search for a product before adding it to the trolley";
+            updateView();
+            return;
+        }
+
+        // Product exists but has NO stock
+        if (theProduct.getStockQuantity() <= 0) {
+            displayLaSearchResult =
+                    "This product is currently out of stock and cannot be added";
+            updateView();
+            return;
+        }
 
     void addToTrolley() {
         if (this.theProduct != null) {

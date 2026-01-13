@@ -71,6 +71,7 @@ public class OrderTracker {
         ordersMap.clear(); // Clears the current map to replace it with the new data.
         ordersMap.putAll(om);// Adds all new order data to the map.
         displayOrderMap();// Updates the display with the new order map.
+        });
     }
 
      //Displays the current order map in the TextArea.

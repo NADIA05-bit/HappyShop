@@ -176,6 +176,7 @@ public class CustomerModel {
             displayTaTrolley = "Your trolley is empty";
             System.out.println("Your trolley is empty");
         }
+
         updateView();
     }
 

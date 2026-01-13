@@ -44,15 +44,46 @@ public class CustomerModel {
                 updateView();
                 return;
             }
-            else{
-                theProduct=null;
-                displayLaSearchResult = "No Product was found with ID " + productId;
-                System.out.println("No Product was found with ID " + productId);
+
+            //Exact product ID search
+            Product exact = databaseRW.searchByProductId(input);
+
+            if (exact != null) {
+                theProduct = exact;
+
+                if (exact.getStockQuantity() > 0) {
+                    displayLaSearchResult = formatProductInfo(exact);
+                } else {
+                    displayLaSearchResult =
+                            formatProductInfo(exact) + "\n\n⚠ OUT OF STOCK";
+                }
+
+                updateView();
+                return;
             }
-        }else{
-            theProduct=null;
-            displayLaSearchResult = "Please type ProductID";
-            System.out.println("Please type ProductID.");
+
+            // Keyword search (ID fragment or description)
+            ArrayList<Product> matches = databaseRW.searchProduct(input);
+
+            if (!matches.isEmpty()) {
+                Product p = matches.get(0); // show first match
+                theProduct = p;
+
+                if (p.getStockQuantity() > 0) {
+                    displayLaSearchResult = formatProductInfo(p);
+                } else {
+                    displayLaSearchResult =
+                            formatProductInfo(p) + "\n\n⚠ OUT OF STOCK";
+                }
+
+                updateView();
+                return;
+            }
+
+            // Nothing found
+            theProduct = null;
+            displayLaSearchResult = "No matching products found";
+            updateView();
         }
         updateView();
     }

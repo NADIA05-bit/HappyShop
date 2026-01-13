@@ -172,7 +172,7 @@ public class CustomerModel {
                 System.out.println("Checkout blocked due to insufficient stock");
             }
         }
-        else{
+        else {
             displayTaTrolley = "Your trolley is empty";
             System.out.println("Your trolley is empty");
         }

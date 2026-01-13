@@ -69,7 +69,6 @@ public class Main extends Application {
      * Creates the Model, View, and Controller objects, links them together so they can communicate with each other.
      * Also creates the DatabaseRW instance via the DatabaseRWFactory and injects it into the CustomerModel.
      * Starts the customer interface.
-     *
      * Also creates the RemoveProductNotifier, which tracks the position of the Customer View
      * and is triggered by the Customer Model when needed.
      */

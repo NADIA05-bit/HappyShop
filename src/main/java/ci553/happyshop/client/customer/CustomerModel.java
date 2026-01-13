@@ -108,9 +108,8 @@ public class CustomerModel {
         // Safe to add
         trolley.add(theProduct);
 
-            // use organised trolley instead of raw list
-            ArrayList<Product> organisedTrolley = getOrganisedTrolley();
-            this.displayTaTrolley = ProductListFormatter.buildString(organisedTrolley);
+        ArrayList<Product> organisedTrolley = getOrganisedTrolley();
+        displayTaTrolley = ProductListFormatter.buildString(organisedTrolley);
 
         } else {
             this.displayLaSearchResult =

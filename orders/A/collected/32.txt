@@ -1,0 +1,10 @@
+Order ID: 32 
+State: Collected
+OrderedDateTime: 2026-01-13 12:45:24 
+ProgressingDateTime: 2026-01-13 12:45:26
+CollectedDateTime: 2026-01-13 12:45:27
+Items:
+ 0009    USB3 drive         ( 1) £   8.99
+--------------------------------------------
+ Total                               £   8.99
+

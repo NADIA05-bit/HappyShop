@@ -1,0 +1,10 @@
+Order ID: 31 
+State: Collected
+OrderedDateTime: 2026-01-13 12:33:53 
+ProgressingDateTime: 2026-01-13 12:33:55
+CollectedDateTime: 2026-01-13 12:33:59
+Items:
+ 0005    Digital Camera     ( 1) £  89.99
+--------------------------------------------
+ Total                               £  89.99
+

@@ -1,0 +1,12 @@
+Order ID: 23 
+State: Collected
+OrderedDateTime: 2026-01-11 14:38:57 
+ProgressingDateTime: 2026-01-11 14:39:02
+CollectedDateTime: 2026-01-11 14:39:11
+Items:
+ 0006    MP3 player         ( 1) £   7.99
+ 0006    MP3 player         ( 1) £   7.99
+ 0008    USB2 drive         ( 1) £   7.99
+--------------------------------------------
+ Total                               £  23.97
+

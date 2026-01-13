@@ -241,4 +241,14 @@ public class CustomerModel {
     public ArrayList<Product> getTrolley() {
         return trolley;
     }
+    private String formatProductInfo(Product p) {
+        return String.format(
+                "Product ID: %s\n%s\nPrice: £%.2f\nStock: %d",
+                p.getProductId(),
+                p.getProductDescription(),
+                p.getUnitPrice(),
+                p.getStockQuantity()
+        );
+    }
+
 }

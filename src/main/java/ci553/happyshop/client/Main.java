@@ -20,7 +20,6 @@ import java.io.IOException;
 /**
  * The Main JavaFX application class. The Main class is executable directly.
  * It serves as a foundation for UI logic and starts all the clients (UI) in one go.
- *
  * This class launches all standalone clients (Customer, Picker, OrderTracker, Warehouse, EmergencyExit)
  * and links them together into a fully working system.
  *

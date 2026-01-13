@@ -35,10 +35,12 @@ public class PickerModel {
 
     // REQUIRED by OrderHub
     public void setOrderMap(TreeMap<Integer, OrderState> om) {
-        orderMap.clear();
-        orderMap.putAll(om);
-        displayTaOrderMap = buildOrderMapString();
-        updatePickerView();
+        javafx.application.Platform.runLater(() -> {
+            orderMap.clear();
+            orderMap.putAll(om);
+            displayTaOrderMap = buildOrderMapString();
+            updatePickerView();
+        });
     }
 
     // Called by PickerClient

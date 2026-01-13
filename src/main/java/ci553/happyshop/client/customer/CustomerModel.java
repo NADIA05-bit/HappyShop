@@ -111,11 +111,9 @@ public class CustomerModel {
         ArrayList<Product> organisedTrolley = getOrganisedTrolley();
         displayTaTrolley = ProductListFormatter.buildString(organisedTrolley);
 
-        } else {
-            this.displayLaSearchResult =
-                    "Please search for an available product before adding it to the trolley";
-            System.out.println("must search and get an available product before add to trolley");
-        }
+        displayTaReceipt = "";
+        updateView();
+    }
 
         this.displayTaReceipt = "";
         this.updateView();

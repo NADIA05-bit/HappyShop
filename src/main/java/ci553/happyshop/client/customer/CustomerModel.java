@@ -140,7 +140,8 @@ public class CustomerModel {
                 );
                 System.out.println(displayTaReceipt);
             }
-            else{ // Some products have insufficient stock — build an error message to inform the customer
+            else {
+                // 1. Build a clear stock shortage message
                 StringBuilder errorMsg = new StringBuilder();
                 for(Product p : insufficientProducts){
                     errorMsg.append("\u2022 "+ p.getProductId()).append(", ")

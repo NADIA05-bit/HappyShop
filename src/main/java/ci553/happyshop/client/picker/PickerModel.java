@@ -124,7 +124,8 @@ public class PickerModel {
 
     private void updatePickerView() {
         if (pickerView != null) {
-            pickerView.update(displayTaOrderMap, displayTaOrderDetail);
+            javafx.application.Platform.runLater(() ->
+            pickerView.update(displayTaOrderMap, displayTaOrderDetail));
         }
     }
     // Lock an order so another picker cannot take it

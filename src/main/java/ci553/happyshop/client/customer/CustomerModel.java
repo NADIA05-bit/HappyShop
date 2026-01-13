@@ -105,9 +105,8 @@ public class CustomerModel {
             return;
         }
 
-    void addToTrolley() {
-        if (this.theProduct != null) {
-            this.trolley.add(this.theProduct);
+        // Safe to add
+        trolley.add(theProduct);
 
             // use organised trolley instead of raw list
             ArrayList<Product> organisedTrolley = getOrganisedTrolley();

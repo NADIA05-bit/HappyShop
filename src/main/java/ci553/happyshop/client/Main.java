@@ -65,8 +65,7 @@ public class Main extends Application {
         startEmergencyExit();
     }
 
-    /** The customer GUI -search prodduct, add to trolley, cancel/submit trolley, view receipt
-     *
+    /** The customer GUI -search product, add to trolley, cancel/submit trolley, view receipt
      * Creates the Model, View, and Controller objects, links them together so they can communicate with each other.
      * Also creates the DatabaseRW instance via the DatabaseRWFactory and injects it into the CustomerModel.
      * Starts the customer interface.

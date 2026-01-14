@@ -75,8 +75,14 @@ public class OrderFileManager {
         Path targetPath = targetDir.resolve(orderFileName);
         if (Files.exists(sourcePath)) {
             updateOrderStateAndTime(sourceDir,orderId,newState); //Edit the file to update order state and add time
-            if(!sourceDir.equals(targetDir)) //Move the file only if the source and destination are different
-                Files.move(sourcePath,targetPath);
+            if (!sourceDir.equals(targetDir)) {
+                if (Files.exists(targetPath)) {
+                    System.out.println("Order " + orderId + " already in " + newState + " state.");
+                    return false; //The system prevents duplicate order state transitions by checking file existence before relocation
+                }
+                Files.move(sourcePath, targetPath);
+            }
+
             return true;
         }
         else{

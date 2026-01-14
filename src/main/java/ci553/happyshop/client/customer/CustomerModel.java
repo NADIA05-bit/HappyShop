@@ -220,6 +220,7 @@ public class CustomerModel {
     }
 
     void updateView() {
+        if (cusView == null) return;
         if(theProduct != null){
             imageName = theProduct.getProductImageName();
             String relativeImageUrl = StorageLocation.imageFolder +imageName; //relative file path, eg images/0001.jpg

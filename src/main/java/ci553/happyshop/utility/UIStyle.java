@@ -78,7 +78,7 @@ public record UIStyle() {
     public static final String redFillBtnStyle ="-fx-background-color: #dba9a9; " +
             "-fx-text-fill: white; -fx-font-size: 14px; ";
 
-    public static final String grayFillBtnStyle = "-fx-background-color: gray; " +
+    public static final String grayFillBtnStyle = "-fx-background-color: #dba9a9; " +
             "-fx-text-fill: white; -fx-font-size: 14px; ";
 
     public static final String blueFillBtnStyle ="-fx-background-color: blue; " +

@@ -1,0 +1,11 @@
+Order ID: 5 
+State: Collected
+OrderedDateTime: 2026-01-16 04:58:31 
+ProgressingDateTime: 2026-01-16 04:58:33
+CollectedDateTime: 2026-01-16 04:58:36
+Items:
+ 0001    HD TV              ( 1) £ 750.00
+ 0001    HD TV              ( 1) £ 750.00
+--------------------------------------------
+ Total                               £1500.00
+

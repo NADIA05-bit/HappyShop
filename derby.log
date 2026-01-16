@@ -1,6 +1,6 @@
 ----------------------------------------------------------------
-Fri Jan 16 04:49:03 GMT 2026:
-Booting Derby version The Apache Software Foundation - Apache Derby - 10.16.1.1 - (1901046): instance a816c00e-019b-c522-b0bf-00000dd3fb88 
+Fri Jan 16 04:58:16 GMT 2026:
+Booting Derby version The Apache Software Foundation - Apache Derby - 10.16.1.1 - (1901046): instance a816c00e-019b-c52b-1e20-00000dc80b98 
 on database directory /Users/nadiarahman/IdeaProjects/HappyShop/happyShopDB with class loader jdk.internal.loader.ClassLoaders$AppClassLoader@65b3120a 
 Loaded from file:/Users/nadiarahman/.m2/repository/org/apache/derby/derby/10.16.1.1/derby-10.16.1.1.jar
 java.vendor=Microsoft

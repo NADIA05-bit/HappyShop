@@ -68,8 +68,8 @@ public record UIStyle() {
             "-fx-border-width: 1px; " +
             "-fx-padding: 5px;";
 
-    public static final String manageStockChildStyle1 = "-fx-background-color: lightyellow; " +
-            "-fx-border-color: lightyellow; " +
+    public static final String manageStockChildStyle1 = "-fx-background-color: #94cce1; " +
+            "-fx-border-color: #7dadbf; " +
             "-fx-border-width: 1px; " +
             "-fx-padding: 5px;";
 

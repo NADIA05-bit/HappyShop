@@ -116,9 +116,9 @@ public class WarehouseView  {
     private Button btnCancelEdit;
     private Button btnSubmitEdit;
     /** Normally, buttons are not kept as instance variables. However, in this case,
-     * btnAdd, btnSub, btnCancelEdit, and btnSubmitEdit:
-     * They are kept as instance variables to manage their states (enabled/disabled) when necessary,
-     * eg. when the Cancel or Submit buttons are clicked, to prevent unintended interactions.
+     btnAdd, btnSub, btnCancelEdit, and btnSubmitEdit:
+     They are kept as instance variables to manage their states (enabled/disabled) when necessary,
+     e.g. when the Cancel or Submit buttons are clicked, to prevent unintended interactions.
      */
 
     //some elements in vbNewProduct,we need to getValue from them and setValue for them

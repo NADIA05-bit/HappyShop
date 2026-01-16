@@ -201,14 +201,7 @@ public class WarehouseView  {
 
         VBox vbSearchResult = new VBox(5,hbLaBtns, obrLvProducts);
 
-        /**
-         * When is setCellFactory() Needed?
-         * If you want to customize each row’s content (e.g.,images, buttons, labels, etc.).
-         * If you need special formatting (like colors or borders).
-         *
-         * When is setCellFactory() NOT Needed?
-         * Each row is just plain text without images or formatting.
-         */
+        
         obrLvProducts.setCellFactory(param -> new ListCell<Product>() {
             @Override
             protected void updateItem(Product product, boolean empty) {

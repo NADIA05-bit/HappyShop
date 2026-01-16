@@ -267,7 +267,7 @@ public class WarehouseView  {
         // Initially set the second child (after ComboBox) to editProduct
         VBox vbProductFormPage = new VBox(10, cbProductFormMode, vbEditProduct);
 
-        // Check selected value and place the corerect child
+        // Check selected value and place the correct child
         //isImageNameEditable for imageChooser using a single method to differciate from edit/add product
         cbProductFormMode.setOnAction(actionEvent -> {
             if (cbProductFormMode.getValue().equals("Edit Existing Product in Stock")) {

@@ -53,7 +53,7 @@ public record UIStyle() {
             "-fx-background-color: #a5d9ed";
 
     public static final String rootStyleYellow = "-fx-padding: 8px; " +
-            "-fx-background-color: lightyellow";
+            "-fx-background-color: #b9ddeb";
 
     public static final String textFiledStyle = "-fx-font-size: 16";
 

@@ -44,7 +44,7 @@ public record UIStyle() {
             "-fx-background-color: #c4e0eb";
 
     public static final String rootStyleBlue = "-fx-padding: 8px; " +
-            "-fx-background-color: lightblue";
+            "-fx-background-color: #7dadbf";
 
     public static final String rootStyleGray = "-fx-padding: 8px; " +
             "-fx-background-color: lightgray";

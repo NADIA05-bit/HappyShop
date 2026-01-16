@@ -245,12 +245,6 @@ public class WarehouseView  {
         vbSearchPage.setAlignment(Pos.TOP_CENTER);
 
         return vbSearchPage;
-
-        /** NOTE for make image
-         * user selected image at runtime, like with a FileChooser, you cannot use getResource().
-         * getResource() is only for static files already bundled inside app.
-         * User-selected files are real files on the computer, not inside the app resources.
-         */
     }
 
     private VBox createProductFormPage() {

@@ -69,10 +69,7 @@ public class WarehouseView  {
 
     public WarehouseController controller;
     private Stage viewWindow;
-    /** A reference to the main window that is used to get its bounds (position and size).
-     * This allows us to position other windows (like the History window or alert) relative to the Warehouse window.
-     * It helps in keeping the UI layout consistent by placing new windows near the Warehouse window.
-     */
+   
 
     //some elements in searchPage
     TextField tfSearchKeyword; //user typing in it

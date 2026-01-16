@@ -28,7 +28,7 @@ public record UIStyle() {
     public static final int EmergencyExitWinHeight = 300;
 
     public static final String labelTitleStyle ="-fx-font-weight: bold; " +
-            "-fx-font-size: 16px; -fx-text-fill: purple;";
+            "-fx-font-size: 16px; -fx-text-fill: #4d6169;";
 
     public static final String labelStyle = "-fx-font-weight: bold; " +
             "-fx-font-size: 14px; " +

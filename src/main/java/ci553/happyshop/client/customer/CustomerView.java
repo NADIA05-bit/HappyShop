@@ -114,7 +114,7 @@ public class CustomerView  {
     }
 
     private VBox CreateTrolleyPage() {
-        Label laPageTitle = new Label("🛒🛒  Trolley 🛒🛒");
+        Label laPageTitle = new Label("🛒Trolley");
         laPageTitle.setStyle(UIStyle.labelTitleStyle);
 
         taTrolley = new TextArea();

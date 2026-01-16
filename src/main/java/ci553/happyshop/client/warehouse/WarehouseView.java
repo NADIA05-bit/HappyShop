@@ -38,6 +38,21 @@ import javafx.scene.input.MouseEvent;
  * 🛒 (Shopping Cart): \uD83D\uDED2
  * 🏬 (Department Store): \uD83C\uDFEC
  *
+ * eg Button btnSearch = new Button("\uD83D\uDD0D");
+ *    Button btnSearch = new Button("🔍");
+ *    case "\uD83D\uDD0D",
+ *    case "🔍"
+ */
+
+/**
+ * The Warehouse interface (WarehouseView) contains two main pages:
+ * a divider line is between the two pages
+ * 1. Search Page:
+ *    - The key data model for the search page is an observable product list.
+ *    - This list is updated by the model when searching the database.
+ *    - A ListView observes the product list. Whenever the list changes,
+ *      the ListView automatically updates itself based on the specified cell factory.
+ *
  * 2. Product Form Page:
  *    - The form page contains a ComboBox for selecting between two actions:
  *      * Editing an existing product

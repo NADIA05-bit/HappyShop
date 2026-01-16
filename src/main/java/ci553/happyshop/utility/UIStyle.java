@@ -33,7 +33,7 @@ public record UIStyle() {
     public static final String labelStyle = "-fx-font-weight: bold; " +
             "-fx-font-size: 14px; " +
             "-fx-text-fill: black; " +
-            "-fx-background-color: lightblue;";
+            "-fx-background-color: #c4e0eb;";
 
     public static final String comboBoxStyle ="-fx-font-weight: bold; " +
             "-fx-font-size: 14px;";

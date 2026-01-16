@@ -28,20 +28,6 @@ import java.sql.SQLException;
 import java.util.ArrayList;
 import javafx.geometry.Insets;
 import javafx.scene.input.MouseEvent;
-/**
- * Some emojis used in the UI. If the emoji does not work on your OS,
- * please change them to their unique Unicode codes.
- * 🔍 (Search): \uD83D\uDD0D
- * ➕ (Plus): \u2795
- * ➖ (Minus): \u2796
- * 🛒 (Shopping Cart): \uD83D\uDED2
- * 🏬 (Department Store): \uD83C\uDFEC
- *
- * eg Button btnSearch = new Button("\uD83D\uDD0D");
- *    Button btnSearch = new Button("🔍");
- *    case "\uD83D\uDD0D",
- *    case "🔍"
- */
 
 /**
  * The Warehouse interface (WarehouseView) contains two main pages:

@@ -28,7 +28,6 @@ import java.sql.SQLException;
 import java.util.ArrayList;
 import javafx.geometry.Insets;
 import javafx.scene.input.MouseEvent;
-
 /**
  * Some emojis used in the UI. If the emoji does not work on your OS,
  * please change them to their unique Unicode codes.
@@ -70,7 +69,7 @@ public class WarehouseView  {
 
     public WarehouseController controller;
     private Stage viewWindow;
-   
+
 
     //some elements in searchPage
     TextField tfSearchKeyword; //user typing in it
@@ -83,7 +82,7 @@ public class WarehouseView  {
     private VBox vbEditProduct; //the seceond child
     private VBox vbNewProduct; //another second child
     String theProFormMode ="EDIT";
-    
+
 
     //some elements in vbEditProduct, we need to getValue from them and setValue for them
     private TextField tfIdEdit;
@@ -94,7 +93,7 @@ public class WarehouseView  {
     private ImageView ivProEdit;
     String userSelectedImageUriEdit;
     boolean isUserSelectedImageEdit = false;
-   
+
     private Button btnAdd;
     private Button btnSub;
     private Button btnCancelEdit;
@@ -132,7 +131,7 @@ public class WarehouseView  {
 
         Scene scene = new Scene(hbRoot, WIDTH, HEIGHT);
         window.setScene(scene);
-        window.setTitle("Search_Page  🛒🛒HappyShop_Warehouse🛒🛒  ProductForm_Page(Edit & AddNew Product)");
+        window.setTitle("🌐HappyShop Warehouse");
         WinPosManager.registerWindow(window,WIDTH,HEIGHT); // Registers the window with WinPosManager to
         // dynamically position itself based on its size, and any already displayed windows.
         window.show();
@@ -185,7 +184,7 @@ public class WarehouseView  {
 
         VBox vbSearchResult = new VBox(5,hbLaBtns, obrLvProducts);
 
-        
+
         obrLvProducts.setCellFactory(param -> new ListCell<Product>() {
             @Override
             protected void updateItem(Product product, boolean empty) {
@@ -542,7 +541,7 @@ public class WarehouseView  {
                                 viewWindow.getWidth(),
                                 viewWindow.getHeight());
     }
-    
+
 
 }
 

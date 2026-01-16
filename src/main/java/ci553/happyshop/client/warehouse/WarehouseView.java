@@ -85,16 +85,7 @@ public class WarehouseView  {
     private VBox vbEditProduct; //the seceond child
     private VBox vbNewProduct; //another second child
     String theProFormMode ="EDIT";
-    /** productFormPage has two children at a time,
-     * 1. cbProductFormMode: A ComboBox that holds two action types for the product form:
-     *    - "EDIT": For editing an existing product
-     *    - "NEW": For adding a new product to stock
-     * The action mode (either "EDIT" or "NEW") is stored in the 'theProFormMode' variable to keep track of the current mode.
-     *
-     * The following two second childeren swap based on the selected value of the ComboBox:
-     * 2. vbEditProduct: contains the UI elements for editing an existing product (visible when "EDIT" is selected)
-     * 2. vbNewProduct: contains the UI elements for adding a new product to stock (visible when "NEW" is selected)
-     */
+    
 
     //some elements in vbEditProduct, we need to getValue from them and setValue for them
     private TextField tfIdEdit;

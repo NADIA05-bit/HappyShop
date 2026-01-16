@@ -76,7 +76,7 @@ public class WarehouseView  {
 
     //some elements in searchPage
     TextField tfSearchKeyword; //user typing in it
-    private Label laSearchSummary; //eg. the lable shows "3 products found" after search
+    private Label laSearchSummary; //eg. the label shows "3 products found" after search
     private ObservableList<Product> obeProductList; //observable product list
     ListView<Product> obrLvProducts; //A ListView observes the product list
 

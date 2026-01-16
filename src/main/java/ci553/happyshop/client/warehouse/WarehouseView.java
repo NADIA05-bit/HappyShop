@@ -105,12 +105,7 @@ public class WarehouseView  {
     private ImageView ivProEdit;
     String userSelectedImageUriEdit;
     boolean isUserSelectedImageEdit = false;
-    /** userSelectedImageUriEdit: URI of the image selected by the user during editing.
-     * This value is retrieved from the image chooser when the user selects or changes the image for an existing product.
-     *
-     * isUserSelectedImageEdit: A flag indicating if the user has selected a new image for editing an existing product.
-     * This helps the model determine if the old image should be deleted and the new image copied to the destination folder.
-     */
+   
     private Button btnAdd;
     private Button btnSub;
     private Button btnCancelEdit;

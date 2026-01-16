@@ -89,7 +89,7 @@ public record UIStyle() {
 
     public static final String alertTitleLabelStyle = "-fx-font-size: 16px; " +
             "-fx-font-weight: bold; " +
-            "-fx-text-fill: red; " + "-fx-background-color: lightblue;";
+            "-fx-text-fill: #4d6169; " + "-fx-background-color: #4d6169;";
 
     public static final String alertContentTextAreaStyle = "-fx-font-size: 14px;" +
             "-fx-font-weight: normal;-fx-control-inner-background: lightyellow; -fx-text-fill: darkblue;";

@@ -1,25 +1,8 @@
 package ci553.happyshop.utility;
 
-/**
- * UIStyle is a centralized Java record that holds all JavaFX UI-related style and size constants
- * used across all client views in the system.
- *
- * These values are grouped here rather than being hardcoded throughout the codebase:
- * - improves maintainability, ensures style consistency,
- * - avoids hardcoded values scattered across the codebase.
- *
- * Example usages:
- * - UIStyle.HistoryWinHeight for setting the height of the order history window
- * - UIStyle.labelStyle for applying consistent styling to labels
- *
- * UIStyle is deliberately defined as a `record` instead of a normal class for several reasons:
- *  - Lightweight and memory-efficient: Records are designed to be compact data carriers
- *    with minimal memory overhead compared to traditional classes.
- *  - No instance needed: Since this holds only static constants, using a record clearly
- *    communicates that no state or behavior is expected.
- *  - Final and immutable by default: Records cannot be extended and implicitly prevent misuse.
- *  - Cleaner syntax: Avoids unnecessary boilerplate (constructors, getters, etc.).
- */
+
+/* UIStyle is a centralized Java record that holds all JavaFX UI-related style and size constants
+ used across all client views in the system. */
 
 public record UIStyle() {
 

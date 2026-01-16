@@ -490,7 +490,7 @@ public class WarehouseView  {
     private void imageChooser(MouseEvent event) {
         FileChooser fileChooser = new FileChooser();
         fileChooser.getExtensionFilters().add(new FileChooser.ExtensionFilter("Images", "*.png", "*.jpg", "*.jpeg"));
-        File file = fileChooser.showOpenDialog(null); //return absolute fullpath of the user selected file
+        File file = fileChooser.showOpenDialog(null); //return absolute full path of the user selected file
                                                               //eg C:/Users/John/Pictures/sample.jpg
         if (file != null) {
 

@@ -491,7 +491,7 @@ public class WarehouseView  {
         FileChooser fileChooser = new FileChooser();
         fileChooser.getExtensionFilters().add(new FileChooser.ExtensionFilter("Images", "*.png", "*.jpg", "*.jpeg"));
         File file = fileChooser.showOpenDialog(null); //return absolute full path of the user selected file
-                                                              //eg C:/Users/John/Pictures/sample.jpg
+
         if (file != null) {
 
             if (theProFormMode.equals("EDIT")) {

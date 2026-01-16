@@ -30,13 +30,13 @@ import javafx.geometry.Insets;
 import javafx.scene.input.MouseEvent;
 
 /**
- * The Warehouse interface (WarehouseView) contains two main pages:
- * a divider line is between the two pages
- * 1. Search Page:
- *    - The key data model for the search page is an observable product list.
- *    - This list is updated by the model when searching the database.
- *    - A ListView observes the product list. Whenever the list changes,
- *      the ListView automatically updates itself based on the specified cell factory.
+ * Some emojis used in the UI. If the emoji does not work on your OS,
+ * please change them to their unique Unicode codes.
+ * 🔍 (Search): \uD83D\uDD0D
+ * ➕ (Plus): \u2795
+ * ➖ (Minus): \u2796
+ * 🛒 (Shopping Cart): \uD83D\uDED2
+ * 🏬 (Department Store): \uD83C\uDFEC
  *
  * 2. Product Form Page:
  *    - The form page contains a ComboBox for selecting between two actions:

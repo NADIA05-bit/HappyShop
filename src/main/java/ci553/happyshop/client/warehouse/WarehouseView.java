@@ -514,7 +514,7 @@ public class WarehouseView  {
         }
     }
 
-    //update the product listVew of serachPage
+    //update the product listVew of searchPage
     void updateObservableProductList( ArrayList<Product> productList) {
         int proCounter = productList.size();
         System.out.println(proCounter);

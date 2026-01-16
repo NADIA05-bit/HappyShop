@@ -92,7 +92,7 @@ public record UIStyle() {
             "-fx-text-fill: #4d6169; " + "-fx-background-color: #4d6169;";
 
     public static final String alertContentTextAreaStyle = "-fx-font-size: 14px;" +
-            "-fx-font-weight: normal;-fx-control-inner-background: lightyellow; -fx-text-fill: darkblue;";
+            "-fx-font-weight: normal;-fx-control-inner-background: #d9f1fa; -fx-text-fill: darkblue;";
 
     public static final String alertContentUserActionStyle = "-fx-font-size: 14px;" +
             "-fx-font-weight: normal; -fx-text-fill: green;";

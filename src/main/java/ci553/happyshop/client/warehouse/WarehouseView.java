@@ -571,29 +571,7 @@ public class WarehouseView  {
                                 viewWindow.getWidth(),
                                 viewWindow.getHeight());
     }
-
-    //   //another way to reset the editChild and NewProChild
-//   // remove the current one then recreate them and add them back
-//    //not use it in this version
-//    public void resetManageStockChild() {
-//        vbManagePage.getChildren().remove(1); // Remove the second child (editChild or addNewProChild)
-//
-//        //Decide which child to recreate and add back
-//        if (theManageType.equals("edit")) {
-//            vbEditProChild = editStockChild(); // Recreate the child
-//            vbManagePage.getChildren().add(vbEditProChild);
-//            proListView.requestFocus();
-//            imageSelectedEdit = false;//reset to false if the user canged image in previous editing
-//        }
-//        if (theManageType.equals("addNew")) {
-//            vbAddProChild = addNewProductToStockChild();  // Recreate the child
-//            vbManagePage.getChildren().add(vbAddProChild);
-//            tfIdNewPro.requestFocus();
-//            imageSelectedNewPro = false;
-//        }
-//    }
-
-//
+    
 
 }
 
